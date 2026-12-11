@@ -128,3 +128,7 @@ También se incorporaron indicadores de enfoque para facilitar la navegación me
 El desarrollo de esta biblioteca permitió aplicar los conocimientos de CSS3 mediante la creación de componentes reutilizables para un sistema de rescate y adopción animal.
 
 Además, se trabajó con variables, pseudoclases, modelo de cajas y reglas de diseño adaptable, buscando mantener una interfaz organizada, accesible y consistente.
+## Integración con Gitflow
+
+La biblioteca de componentes UI Kit se desarrolla en la rama feature/ui-kit.
+Una vez completada su implementación, los cambios se integran en la rama develop. 
