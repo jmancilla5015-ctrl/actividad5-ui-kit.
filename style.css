@@ -1,0 +1,741 @@
+
+/* =====================================================
+   PROYECTO: UI KIT - SISTEMA DE RESCATE ANIMAL
+   UNIDAD 3: ESTILO DE UN DOCUMENTO WEB Y DISEÑO ADAPTABLE
+   ARCHIVO: style.css
+   ===================================================== */
+
+
+/* =====================================================
+   1. VARIABLES DEL DESIGN SYSTEM
+   ===================================================== */
+
+:root {
+
+    /* Colores corporativos */
+    --color-primary: #2563EB;
+    --color-primary-dark: #1D4ED8;
+
+    --color-secondary: #475569;
+    --color-secondary-dark: #334155;
+
+    --color-success: #16A34A;
+    --color-error: #DC2626;
+    --color-warning: #F59E0B;
+
+    /* Colores complementarios */
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-text: #1E293B;
+    --color-text-light: #64748B;
+    --color-border: #CBD5E1;
+
+    /* Colores suaves para etiquetas */
+    --color-high-bg: #FEE2E2;
+    --color-medium-bg: #FEF3C7;
+    --color-low-bg: #DCFCE7;
+
+    /* Tipografía */
+    --font-family: Arial, Helvetica, sans-serif;
+
+    /* Tamaños */
+    --font-size-base: 16px;
+    --font-size-small: 14px;
+    --font-size-large: 20px;
+
+    /* Bordes */
+    --border-radius: 10px;
+    --border-radius-small: 6px;
+
+    /* Sombras */
+    --shadow-card: 0 4px 15px rgba(15, 23, 42, 0.08);
+    --shadow-hover: 0 8px 22px rgba(15, 23, 42, 0.14);
+
+    /* Espaciado */
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 24px;
+}
+
+
+/* =====================================================
+   2. CONFIGURACIÓN GENERAL
+   ===================================================== */
+
+/* Aplicación del modelo de cajas */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Desplazamiento suave */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos generales del documento */
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* Imágenes adaptables */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Contenedor reutilizable */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   3. ENCABEZADO Y NAVEGACIÓN
+   ===================================================== */
+
+.header {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-card);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-large);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 36px;
+}
+
+.logo h1 {
+    color: var(--color-primary);
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.logo p {
+    color: var(--color-text-light);
+    font-size: var(--font-size-small);
+}
+
+/* Navegación */
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navigation a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--color-primary);
+}
+
+.navigation a:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+
+/* =====================================================
+   4. SECCIÓN DE PRESENTACIÓN
+   ===================================================== */
+
+.hero {
+    margin-top: 35px;
+    margin-bottom: 45px;
+    padding: 55px 45px;
+    border-radius: var(--border-radius);
+    background: linear-gradient(
+        135deg,
+        #DBEAFE,
+        #EFF6FF
+    );
+    border: 1px solid #BFDBFE;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--color-primary-dark);
+    font-size: var(--font-size-small);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    color: #1E3A8A;
+}
+
+.hero p {
+    color: #334155;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+
+/* =====================================================
+   5. SECCIONES DE COMPONENTES
+   ===================================================== */
+
+.component-section {
+    margin-bottom: 50px;
+    scroll-margin-top: 110px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-number {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #DBEAFE;
+    color: var(--color-primary-dark);
+    border-radius: var(--border-radius-small);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    color: var(--color-text);
+}
+
+.section-heading p {
+    color: var(--color-text-light);
+    font-size: var(--font-size-small);
+}
+
+/* Contenedor común de los componentes */
+
+.component-box {
+    background-color: var(--color-surface);
+    padding: 28px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-card);
+}
+
+.component-box h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   6. BOTONES REUTILIZABLES
+   ===================================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 2px solid transparent;
+    border-radius: var(--border-radius-small);
+    font-family: inherit;
+    font-size: var(--font-size-base);
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Botón primario */
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+}
+
+/* Botón secundario */
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: #FFFFFF;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-secondary-dark);
+    transform: translateY(-2px);
+}
+
+/* Botón de peligro */
+
+.btn-danger {
+    background-color: var(--color-error);
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #2cb91c;
+    transform: translateY(-2px);
+}
+
+/* Estado de enfoque de los botones */
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* Tamaño pequeño */
+
+.btn-small {
+    padding: 9px 14px;
+    font-size: var(--font-size-small);
+}
+
+/* Grupo de botones */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =====================================================
+   7. FORMULARIOS
+   ===================================================== */
+
+.rescue-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: none;
+}
+
+.form-group > label,
+.form-group legend {
+    color: var(--color-text);
+    font-weight: bold;
+    font-size: var(--font-size-base);
+}
+
+/* Campos de texto y listas */
+
+.form-group input:not([type="radio"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-small);
+    background-color: #ffffff;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: var(--font-size-base);
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Efecto al recibir el foco */
+
+.form-group input:not([type="radio"]):focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Estilos del área de texto */
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Opciones de urgencia */
+
+.urgency-group {
+    border: 1px solid var(--color-border);
+    padding: 15px;
+    border-radius: var(--border-radius-small);
+}
+
+.urgency-group legend {
+    padding: 0 8px;
+}
+
+.radio-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* Radio button */
+
+.radio-label input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+}
+
+.radio-label input[type="radio"]:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.radio-text {
+    font-weight: bold;
+    font-size: var(--font-size-small);
+}
+
+.urgency-high {
+    color: var(--color-error);
+}
+
+.urgency-medium {
+    color: #B45309;
+}
+
+.urgency-low {
+    color: var(--color-success);
+}
+
+
+/* =====================================================
+   8. TARJETAS DE ANIMALES
+   ===================================================== */
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.animal-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Imagen o representación visual */
+
+.animal-image {
+    min-height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+}
+
+.animal-image-one {
+    background-color: #DBEAFE;
+}
+
+.animal-image-two {
+    background-color: #FCE7F3;
+}
+
+.animal-image-three {
+    background-color: #DCFCE7;
+}
+
+/* Contenido de las tarjetas */
+
+.animal-card-content {
+    padding: 20px;
+}
+
+.animal-card-content h3 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.animal-card-content p {
+    color: var(--color-text-light);
+    font-size: var(--font-size-small);
+    margin-bottom: 15px;
+}
+
+.animal-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: var(--font-size-small);
+    margin-bottom: 18px;
+}
+
+
+/* =====================================================
+   9. BADGES Y ALERTAS
+   ===================================================== */
+
+.badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Urgencia alta */
+
+.badge-high {
+    color: #991B1B;
+    background-color: var(--color-high-bg);
+}
+
+/* Urgencia media */
+
+.badge-medium {
+    color: #92400E;
+    background-color: var(--color-medium-bg);
+}
+
+/* Urgencia baja */
+
+.badge-low {
+    color: #166534;
+    background-color: var(--color-low-bg);
+}
+
+/* Estados del rescate */
+
+.badge-rescued {
+    color: #1D4ED8;
+    background-color: #DBEAFE;
+}
+
+.badge-treatment {
+    color: #7E22CE;
+    background-color: #F3E8FF;
+}
+
+.badge-adoption {
+    color: #047857;
+    background-color: #D1FAE5;
+}
+
+.badges-container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.status-heading {
+    margin-top: 28px;
+}
+
+
+/* =====================================================
+   10. PIE DE PÁGINA
+   ===================================================== */
+
+.footer {
+    margin-top: 50px;
+    padding: 30px 0;
+    background-color: #1E293B;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.footer p {
+    font-size: var(--font-size-small);
+    margin: 5px 0;
+}
+
+
+/* =====================================================
+   11. DISEÑO ADAPTABLE - TABLETAS
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .header-content {
+        flex-direction: column;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    .navigation ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+
+}
+
+
+/* =====================================================
+   12. DISEÑO ADAPTABLE - CELULARES
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .header-content {
+        align-items: flex-start;
+    }
+
+    .navigation ul {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 30px 20px;
+        margin-top: 20px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .component-box {
+        padding: 18px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button-group .btn {
+        width: 100%;
+    }
+
+    .radio-options {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .badges-container {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+/* =====================================================
+   13. ACCESIBILIDAD Y MOVIMIENTO REDUCIDO
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
