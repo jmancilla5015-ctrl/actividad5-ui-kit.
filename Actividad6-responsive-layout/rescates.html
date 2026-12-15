@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulta de animales rescatados">
+    <title>Consultar rescates - Sistema Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon" aria-hidden="true">🐾</span>
+                <div>
+                    <h1>Sistema de Rescate Animal</h1>
+                    <p>Protegiendo vidas y creando oportunidades</p>
+                </div>
+            </div>
+
+            <nav class="navigation" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html">Reportar rescate</a></li>
+                    <li><a href="rescates.html" aria-current="page">Consultar rescates</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">Seguimiento de casos</span>
+                <h2>Animales rescatados</h2>
+                <p>
+                    Consulte los casos registrados y conozca el estado
+                    de recuperación de cada animal.
+                </p>
+            </div>
+        </section>
+
+        <section class="component-section">
+            <div class="section-heading">
+                <div class="section-number">01</div>
+                <div>
+                    <h2>Listado de rescates registrados</h2>
+                    <p>Información de los casos registrados en el sistema.</p>
+                </div>
+            </div>
+
+            <div class="component-box">
+                <div class="table-responsive">
+                    <table class="rescue-table">
+                        <caption>Registro de casos de rescate animal</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Código</th>
+                                <th scope="col">Fecha</th>
+                                <th scope="col">Especie</th>
+                                <th scope="col">Ubicación</th>
+                                <th scope="col">Responsable</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>RES-001</td>
+                                <td>2026-09-25</td>
+                                <td>Perro</td>
+                                <td>Quito</td>
+                                <td>Voluntario</td>
+                                <td>
+                                    <span class="badge badge-rescued">
+                                        Rescatado
+                                    </span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>RES-002</td>
+                                <td>2026-09-28</td>
+                                <td>Gato</td>
+                                <td>Guayaquil</td>
+                                <td>Veterinario</td>
+                                <td>
+                                    <span class="badge badge-treatment">
+                                        En tratamiento
+                                    </span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>RES-003</td>
+                                <td>2026-10-02</td>
+                                <td>Fauna silvestre</td>
+                                <td>Cuenca</td>
+                                <td>Voluntario</td>
+                                <td>
+                                    <span class="badge badge-adoption">
+                                        Disponible para adopción
+                                    </span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="table-note">
+                    Nota: Los registros presentados son datos ficticios
+                    utilizados como ejemplo académico.
+                </p>
+            </div>
+        </section>
+
+        <section class="component-section">
+            <div class="section-heading">
+                <div class="section-number">02</div>
+                <div>
+                    <h2>Estados de seguimiento</h2>
+                    <p>Descripción de las etapas del proceso.</p>
+                </div>
+            </div>
+
+            <div class="cards-container">
+
+                <article class="component-box">
+                    <span class="badge badge-rescued">Rescatado</span>
+                    <h3>Ingreso al sistema</h3>
+                    <p>Animal que acaba de ingresar al sistema.</p>
+                </article>
+
+                <article class="component-box">
+                    <span class="badge badge-treatment">En tratamiento</span>
+                    <h3>Atención veterinaria</h3>
+                    <p>Animal que recibe atención veterinaria.</p>
+                </article>
+
+                <article class="component-box">
+                    <span class="badge badge-adoption">
+                        Disponible para adopción
+                    </span>
+                    <h3>Proceso de adopción</h3>
+                    <p>Animal que puede iniciar un proceso de adopción.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="component-section">
+            <div class="component-box">
+                <h2>¿Desea registrar otro rescate?</h2>
+                <p>
+                    Puede ingresar un nuevo caso mediante el formulario
+                    de registro.
+                </p>
+                <div class="button-group">
+                    <a href="reportar.html" class="btn btn-primary">
+                        Registrar otro rescate
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Sistema de Control de Rescate y Adopción Animal</p>
+            <p>Proyecto académico - HTML5 y CSS3</p>
+        </div>
+    </footer>
+
+</body>
+</html>

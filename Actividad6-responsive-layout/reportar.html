@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para reportar animales rescatados">
+    <title>Reportar rescate - Sistema Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon" aria-hidden="true">🐾</span>
+                <div>
+                    <h1>Sistema de Rescate Animal</h1>
+                    <p>Protegiendo vidas y creando oportunidades</p>
+                </div>
+            </div>
+
+            <nav class="navigation" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html" aria-current="page">Reportar rescate</a></li>
+                    <li><a href="rescates.html">Consultar rescates</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">Nuevo registro</span>
+                <h2>Reportar un animal rescatado</h2>
+                <p>
+                    Complete la información solicitada para registrar
+                    un nuevo caso y facilitar la atención del animal.
+                </p>
+            </div>
+        </section>
+
+        <section class="component-section">
+            <div class="section-heading">
+                <div class="section-number">01</div>
+                <div>
+                    <h2>Formulario de registro</h2>
+                    <p>Ingrese los datos del reportante y del animal.</p>
+                </div>
+            </div>
+
+            <div class="component-box">
+                <form class="rescue-form" action="#" method="get">
+
+                    <fieldset class="form-group">
+                        <legend>Datos del reportante</legend>
+
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo:</label>
+                            <input type="text" id="nombre" name="nombre"
+                                required minlength="3" maxlength="100">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico:</label>
+                            <input type="email" id="correo" name="correo"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono"
+                                required pattern="[0-9]{10}"
+                                title="Ingrese un número de 10 dígitos">
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group">
+                        <legend>Información del animal</legend>
+
+                        <div class="form-group">
+                            <label for="especie">Especie del animal:</label>
+                            <select id="especie" name="especie" required>
+                                <option value="">Seleccione una especie</option>
+                                <option value="perro">Perro</option>
+                                <option value="gato">Gato</option>
+                                <option value="fauna-silvestre">
+                                    Fauna silvestre
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="edad">Edad aproximada:</label>
+                            <input type="number" id="edad" name="edad"
+                                min="0" max="100">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ubicacion">Lugar del rescate:</label>
+                            <input type="text" id="ubicacion" name="ubicacion"
+                                required minlength="5">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="descripcion">Descripción del caso:</label>
+                            <textarea id="descripcion" name="descripcion"
+                                rows="5" required minlength="10"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group">
+                        <legend>Información del rescate</legend>
+
+                        <div class="form-group">
+                            <label for="fecha">Fecha del rescate:</label>
+                            <input type="date" id="fecha" name="fecha"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="estado">Estado del animal:</label>
+                            <select id="estado" name="estado" required>
+                                <option value="">Seleccione un estado</option>
+                                <option value="rescatado">Rescatado</option>
+                                <option value="tratamiento">En tratamiento</option>
+                                <option value="disponible">
+                                    Disponible para adopción
+                                </option>
+                                <option value="adoptado">Adoptado</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="responsable">Responsable asignado:</label>
+                            <input type="text" id="responsable"
+                                name="responsable" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group urgency-group">
+                        <legend>Nivel de urgencia</legend>
+
+                        <div class="radio-options">
+                            <label class="radio-label urgency-high">
+                                <input type="radio" name="urgencia"
+                                    value="alta" required>
+                                <span class="radio-text">Alta</span>
+                            </label>
+
+                            <label class="radio-label urgency-medium">
+                                <input type="radio" name="urgencia"
+                                    value="media">
+                                <span class="radio-text">Media</span>
+                            </label>
+
+                            <label class="radio-label urgency-low">
+                                <input type="radio" name="urgencia"
+                                    value="baja">
+                                <span class="radio-text">Baja</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="button-group">
+                        <button type="submit" class="btn btn-primary">
+                            Registrar rescate
+                        </button>
+
+                        <button type="reset" class="btn btn-secondary">
+                            Limpiar formulario
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Sistema de Control de Rescate y Adopción Animal</p>
+            <p>Proyecto académico - HTML5 y CSS3</p>
+        </div>
+    </footer>
+
+</body>
+</html>
